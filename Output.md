@@ -1,3 +1,5 @@
+Output files are generated as a result of the simulation.
+There are two types of output files: policy output and metrics output.
 
 #### Policy Output
 
