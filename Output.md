@@ -1,4 +1,4 @@
-Output files are generated as a result of the simulation and should be stored on the [output directory](/output).  
+Output files are generated as a result of the simulation and should be stored on the [output directory](https://github.com/ufcg-lsd/autoscaling-analyser/tree/main/output).  
 There are two types of output files: policy output and metrics output.
 
 ### Policy Output
@@ -21,7 +21,7 @@ This cooldown is trigger right after the scaling up action.
 - **CooldownDown**: Amount of timestamps to wait until the next scaling down decision.
 This cooldown is trigger right after the scaling down action.
 
-you can see an example [here](/output/simple_scaling.csv).
+you can see an example [here](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/output/simple_scaling.csv).
 
 ### Metrics Output
 
@@ -35,4 +35,4 @@ It contains a table with the following columns:
 - **SMAPE**: Symmetric mean absolute percentage error between real and simulated ADI.
 - **PDIFF**: Percentage difference between real and simulated allocated cores.
 
-you can see an example [here](/output/simple_scaling_metrics.csv).
+you can see an example [here](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/output/simple_scaling_metrics.csv).
