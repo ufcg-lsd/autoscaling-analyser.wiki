@@ -1,0 +1,19 @@
+The configuration file has the following parameters:
+
+- **input_file**: input file path.
+- **output_file**: Output file path.
+- **metrics_output_file**: Metrics Output file path.
+- **metrics**: True if you want to calculate metrics and False otherwise.
+- **Initial allocated cores**: the amount of cores initially available for your
+application.
+- **process_data_func**: Function inside data_processing.R to convert your
+input file into a readable format for the simulator.
+- **application_start_time**: duration until the VM has loaded the application and
+is ready to go.
+  - **min**: Minimum amount of timestamps for the application start time.
+  - **max**: Maximum amount of timestamps for the application start time.
+- **policies**
+  - **use**: Policy name you want to use for the simulation.
+    
+Each policy has different parameters on the config file, which will be discussed
+under the policies section.
