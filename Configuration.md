@@ -1,4 +1,4 @@
-The configuration file has the following parameters:
+### Parameters
 
 ```
 ---
@@ -17,6 +17,7 @@ policies:
     ...
 ```
 
+### Description
 - **input_file**: input file path.
 - **output_file**: Output file path.
 - **metrics_output_file**: Metrics Output file path.
