@@ -11,7 +11,7 @@ on the system. It contains a table with the following columns:
 - **AllocatedCores**: Allocated cores by the simulation.
 - **SystemUtilization**: Percentage of demanded cores over allocated cores.
 - **RealAllocatedCores**: Real allocated cores by the trace's auto-scaling policy.
-- **RealSystemUtilization**: Real system utilization by the trace's auto-scaling policy.
+- **RealSystemUtilization**: Real system utilization percentage by the trace's auto-scaling policy.
 - **ExceededCores**: Amount of cores that is not supported by the allocated
 infrastructure.
 - **Decision**: Amount of new cores decided by the policy, that will be allocated
