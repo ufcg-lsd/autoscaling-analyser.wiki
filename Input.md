@@ -13,4 +13,4 @@ The timestamp unit is milliseconds.
 
 If your trace doesn't fit this format you can create your own function to convert it to this
 template inside the [data processing file](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/src/data_processing.R).
-There is already a function implemented to help you.
+There is already a function implemented to guide you.
