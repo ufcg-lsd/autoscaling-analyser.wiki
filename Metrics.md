@@ -1,4 +1,4 @@
-### Auto-scaling Demand Index
+### ADI (Auto-scaling Demand Index)
 
 The ADI metric proposed by Marco A. S. Netto on the "Evaluating Auto-scaling Strategies for Cloud Computing Environments" article. The implementation was developed based on the rules and parameters of the article.
 
