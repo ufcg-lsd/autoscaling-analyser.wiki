@@ -1,4 +1,4 @@
-Policies decide how much resource will be (de)allocated for the simulation.  
+Policies decide how much resource will be (de)allocated at a given timestamp
 There are two policies implemented on the simulator: 
 [simple scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-simple-step.html)
 and [target tracking](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-scaling-target-tracking.html).  
