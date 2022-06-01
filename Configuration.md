@@ -34,4 +34,4 @@ is ready to go.
   - **use**: Policy name you want to use for the simulation.
     
 Each policy has different parameters on the config file, which is discussed
-under the [policies](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Policies) section.
+under the [policies](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Policies) page.
