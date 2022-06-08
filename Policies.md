@@ -30,9 +30,10 @@ This policy goal is to maintain the utilization percentage close to the target v
 delivering QoS (Quality of Service) than saving costs. So, it scales up when the utilization surpasses  
 the threshold, but is more tolerant to utilization levels below the target.
 
-- ****:
-- ****:
-- ****:
-- ****:
-- ****:
+- **target_value**: Target utilization level of your application's cores
+- **scale_in_threshold**: 
+- **vm_cores**:
+- **cooldown**:
+  - **up**:
+  - **down**:
 
