@@ -31,9 +31,9 @@ delivering QoS (Quality of Service) than saving costs. So, it scales up when the
 the threshold, but is more tolerant to utilization levels below the target.
 
 - **target_value**: Target utilization level of your application's cores
-- **scale_in_threshold**: 
-- **vm_cores**:
-- **cooldown**:
-  - **up**:
-  - **down**:
+- **scale_in_threshold**: Percentage utilization tolerance below the target value.
+- **vm_cores**: Amount of cores per VM.
+- **cooldown**: 
+  - **up**: Amout of timestamps to wait until the next scaling up decision.
+  - **down**: Amout of timestamps to wait until the next scaling down decision.
 
