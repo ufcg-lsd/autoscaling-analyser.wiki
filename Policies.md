@@ -18,8 +18,8 @@ This policy goal is to maintain the utilization percentage between the lower and
 - **lower_bound**: The minimum utilization level percentage of your application's cores
 - **upper_bound**: The maximum utilization level percentage of your application's cores
 - **step_type**: Step size unit. Can be either "cores" for amount of cores or "percentage" for percentage of cores (from 0 to 1).
-- **up_step_size**: The amount of cores you want to add on scaling up operations.
-- **down_step_size**: The amount of cores you want to remove on scaling down operations.
+- **up_step_size**: Either The amount or percentage (based on step_type) of cores you want to add on scaling up operations.
+- **down_step_size**: Either The amount or percentage (based on step_type) of cores you want to remove on scaling down operations.
 - **evaluation_period**: Amount of consecutives timestamps to evaluate before making a scaling decision.
 - **cooldown**: Amout of timestamps to wait until the next auto scaling decision.
 
