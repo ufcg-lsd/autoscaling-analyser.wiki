@@ -11,6 +11,12 @@ input file into a readable format for the simulator.
 is ready to go.
   - **min**: Minimum amount of timestamps for the application start time.
   - **max**: Maximum amount of timestamps for the application start time.
+- **scheduling**: cron configuration if the application has it. If it does, the parameters are:
+  - **task**: each cron configuration is a different task, and you should add a new one with a number representing the respective order, ex.: task1, task2.
+    - **cronExpression**: the cron schedule expression as settled in the application policies.
+    - **scaleTargetCapacity**: the target capacity settled in the application policies.
+    - **scaleMinCapacity**: the minimum capacity settled in the application policies.
+    - **scaleMaxCapacity**: the maximum capacity settled in the application policies.
 - **policies**
   - **use**: Policy name you want to use for the simulation.
     
