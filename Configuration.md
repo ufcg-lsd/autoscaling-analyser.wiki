@@ -17,6 +17,8 @@ is ready to go.
     - **scaleTargetCapacity**: the target capacity settled in the application policies.
     - **scaleMinCapacity**: the minimum capacity settled in the application policies.
     - **scaleMaxCapacity**: the maximum capacity settled in the application policies.
+    - **scaleUpStepSize**: the step size settled in the application policies when scaling up.
+    - **scaleDownStepSize**: the step size settled in the application policies when scaling down.
 - **policies**
   - **use**: Policy name you want to use for the simulation.
     
