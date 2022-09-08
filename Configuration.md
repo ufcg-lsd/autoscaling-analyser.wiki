@@ -5,7 +5,7 @@ You can do all the necessary configurations for a simulation by editing the conf
 - **output_file**: The path of the output file. You can find more details about the Output [here](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Output).
 - **metrics**: True if you want to calculate metrics and False otherwise. The metrics implemented in the simulator are described [here](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Metrics).
 - **metrics_output_file**: The path to a file were the metrics should be written if calculated.
-- **Initial allocated cores**: The amount of cores initially allocated for your application. If not specified, the simulator will consider the number of cores in the first line of the input file as this variable.
+- **initial allocated cores**: The amount of cores initially allocated for your application. If not specified, the simulator will consider the number of cores in the first line of the input file as this variable.
 - **process_data_func**: If your input file format doesn’t match the expected input format, you can specify a function to convert your data into the desired format. The implementation of this function should go in the src/data_processing.R file. You should pass the name of this function here.
 - **application_start_time**: Time needed for the application to be ready to receive requests. This must be specified as a closed interval. For each scale-up action, an integer number in the interval will be chosen uniformly and used as the start_time.
   - **min**: Minimum application start time.
