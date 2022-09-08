@@ -24,7 +24,7 @@ pip install croniter
 
 ## Usage
 
-You will need to configure your simulation updating the [config.yaml](config.yaml) file. The details of how to modify this file are available [here](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Configuration).
+You will need to configure your simulation updating the [config.yaml](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/config.yaml) file. The details of how to modify this file are available [here](https://github.com/ufcg-lsd/autoscaling-analyser/wiki/Configuration).
 
 After updating the config file, run the following command in the root directory of this repository:
 ```bash
