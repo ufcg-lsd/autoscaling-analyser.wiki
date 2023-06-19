@@ -1,11 +1,11 @@
 Input files are supposed to be stored in the ``/data`` directory. The file has to be in CSV format and be composed of two columns: timestamp and Cores. Every line of the Cores column is filled with floating numbers, representing the number of cores used by a given application in each timestamp. The timestamp unit is milliseconds.
 
-| timestamp   | Cores     |
-|:------------|:----------| 
-| 1617228000  | 12.22     | 
-| 1617228060  | 10.10     |   
-| 1617228120  | 8.64      |    
-| ...         | ...       |
+| timestamp   | Cores     | InstanceType |
+|:------------|:----------| ------------ |
+| 1617228000  | 12.22     | t2.medium    |
+| 1617228060  | 10.10     | t2.medium    |
+| 1617228120  | 8.64      | t2.medium    |
+| ...         | ...       | ...          | 
 
 If your trace doesn't fit this format, you can create your function to convert it. The implementation of this function must be in the [data processing file](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/src/data_processing.R). There are some functions already implemented that might guide you. We will describe two of them here.
 
