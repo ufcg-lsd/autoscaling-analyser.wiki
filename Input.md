@@ -1,20 +1,29 @@
-Input files are supposed to be stored in the ``/data`` directory. The file has to be in CSV format and be composed of two columns: timestamp and Cores. Every line of the Cores column is filled with floating numbers, representing the number of cores used by a given application in each timestamp. The timestamp unit is milliseconds.
+Input files are supposed to be stored in the ``/data`` directory. 
 
-| timestamp   | Cores     | InstanceType |
+The file has to be in CSV format and be composed of three columns: timestamp, Average and InstanceType.
+
+- timestamp: Timestamp in unix format. Usually per minute
+- InstanceType: AWS instance flavor type (e.g. t2.small, t2.medium, t2.large). The simulator will calculate the allocated cores in the application based on the amount of VCPUs this instance has
+- Average: Average number of VCPUs utilized at this timestamp by the application
+
+| timestamp   | Average   | InstanceType |
 |:------------|:----------| ------------ |
-| 1617228000  | 12.22     | t2.medium    |
-| 1617228060  | 10.10     | t2.medium    |
-| 1617228120  | 8.64      | t2.medium    |
+| 1617228000  | 1.22      | t2.small     |
+| 1617228060  | 3.10      | t2.medium    |
+| 1617228120  | 5.64      | t2.large     |
 | ...         | ...       | ...          | 
 
 If your trace doesn't fit this format, you can create your function to convert it. The implementation of this function must be in the [data processing file](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/src/data_processing.R). There are some functions already implemented that might guide you. We will describe two of them here.
 
-## Function `process_util_data`
+## Function `process_average_cores`
 
-This function is adequate when your scaling strategy is considering the **Average Utilization** to make decisions. It expects a CSV input file with the following columns: timestamp, InstanceType, and Average. Each line in this file represents an instance/VM in some infrastructure, the column Average is the average CPU utilization of the last minute at the given timestamp.
+This function is adequate when your scaling strategy is considering the **average cores utilization** to make decisions.
+This function calculates the number of allocated cores by collecting the number of vCPUs of each instance type and
+calculates the demanded cores by multiplying the amount of VCPUs by the average utilization.
 
-To convert the data for the expected format, this function will collect the number of vCPUs of each instance type and calculate the number of used cores: `Used = # vCPUs * Average`. For each timestamp, each instance's used cores will be summed to result in the number of used cores at the given timestamp, thus resulting in the `Cores` column described above.
+## Function `process_maximum_cores`
 
-## Function `process_util_data_max`
+This function is adequate when your scaling strategy is considering the **max cores utilization** to make decisions.
 
-This function is equivalent to the previous one, but is adequate when your scaling strategy is considering the **Max Utilization** to make decisions.
+This function calculates the number of allocated cores by collecting the number of vCPUs of each instance type and
+calculates the demanded cores by multiplying the amount of VCPUs by the maximum utilization.
