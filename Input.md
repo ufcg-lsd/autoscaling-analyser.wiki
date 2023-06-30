@@ -13,6 +13,16 @@ The file has to be in CSV format and be composed of three columns: timestamp, Av
 | 1617228120  | 5.64      | t2.large     |
 | ...         | ...       | ...          | 
 
+One way to calculate the average is using this formula:
+
+average = sum ( VM cores * CPU utilization % )
+
+or alternatively:
+
+average = Number of VMs on cluster * Number of VCPUs per Vm
+
+Note that this approach only works on a cluster where all VMs have the same instance type.
+
 If your trace doesn't fit this format, you can create your function to convert it. The implementation of this function must be in the [data processing file](https://github.com/ufcg-lsd/autoscaling-analyser/blob/main/src/data_processing.R). There are some functions already implemented that might guide you. We will describe two of them here.
 
 ## Function `process_average_cores`
