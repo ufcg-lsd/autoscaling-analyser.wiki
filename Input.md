@@ -19,7 +19,7 @@ average = sum ( VM cores * CPU utilization % )
 
 or alternatively:
 
-average = Number of VMs on cluster * Number of VCPUs per Vm * Average cluster's CPU utilization
+average = Number of VMs on cluster * Number of VCPUs per Vm * Average cluster CPU utilization
 
 Note that this approach only works on a cluster where all VMs have the same instance type.
 
